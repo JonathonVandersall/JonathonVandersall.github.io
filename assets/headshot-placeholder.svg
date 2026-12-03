@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="336" viewBox="0 0 336 336" role="img" aria-labelledby="title desc">
+  <title>Headshot placeholder</title>
+  <desc>Replace this file with a professional photo of Jonathon Vandersall before publishing.</desc>
+  <rect width="336" height="336" fill="#d7e4dc"/>
+  <circle cx="168" cy="128" r="52" fill="#215544"/>
+  <path d="M64 292c16-64 64-96 104-96s88 32 104 96" fill="#215544"/>
+  <text x="168" y="318" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#173d31">Add a headshot</text>
+</svg>
